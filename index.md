@@ -4,7 +4,7 @@ title: Politique de confidentialité — Belote & Rebelote
 
 # Politique de confidentialité de Belote & Rebelote
 
-*Dernière mise à jour : 17 décembre 2026*
+*Dernière mise à jour : 26 décembre 2026*
 
 Belote & Rebelote est un jeu de belote pour Android, édité par MXY7, développeur indépendant.
 Cette page explique quelles données le jeu utilise. En résumé : **le jeu ne collecte aucune donnée personnelle et n'envoie rien à personne.**
@@ -22,11 +22,18 @@ Cette page explique quelles données le jeu utilise. En résumé : **le jeu ne c
 
 Pour fonctionner, le jeu enregistre **uniquement sur votre téléphone** :
 
-- la partie en cours, pour la reprendre si l'application est fermée ;
-- vos réglages (vitesse, son, vibration…) ;
-- vos statistiques de jeu (parties jouées, victoires…).
+- la partie en cours dans chaque mode de jeu, pour la reprendre si l'application est fermée ;
+- vos réglages (vitesse, son, vibration, affichage…) ;
+- vos statistiques de jeu (parties jouées, victoires…), vos succès et vos médailles ;
+- l'historique de vos 20 dernières parties, avec leur date ;
+- vos résultats dans les autres modes : défi du jour, Survie, tournoi, problèmes ;
+- le portrait que vous composez dans le jeu (un dessin, jamais une photo).
 
 Ces fichiers ne quittent jamais votre téléphone. Le développeur n'y a pas accès. Ils sont effacés quand vous désinstallez le jeu ou videz ses données dans les réglages d'Android.
+
+## Partage de votre score
+
+Le bouton « Partager » du défi du jour ouvre le menu de partage d'Android avec un court texte (votre score). Rien n'est envoyé sans vous : c'est vous qui choisissez l'application et le destinataire, ou qui annulez.
 
 ## Autorisations
 
